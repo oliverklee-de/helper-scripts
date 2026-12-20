@@ -115,6 +115,8 @@ SKIPCOND=(
 # Composer packages
 -o -path "*/vendor/*"
 
+# LM Studio models
+-o -path "*/.lmstudio/models/*"
 
 ########################################
 # caches
